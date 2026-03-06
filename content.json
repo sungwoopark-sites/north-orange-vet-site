@@ -1,0 +1,131 @@
+{
+  "business_name": "North Orange Veterinary Clinic",
+  "tagline": "Full-service, small animal veterinary hospital",
+  "phone": "760-728-2244",
+  "email": "info@northorangevet.com",
+  "address": "427 North Orange Ave., Fallbrook, CA",
+  "hours": "Monday–Friday 9am–5pm, closed on weekends and holidays",
+  "about": "North Orange Veterinary Clinic is a well-established, full-service, small animal veterinary hospital providing comprehensive medical, surgical and dental care. We provide a broad spectrum of diagnostic procedures through in-house testing and the use of external laboratories. We also work closely with local practices when special diagnostic procedures are required. The facility includes a well-stocked pharmacy, in-hospital surgery suite, in-house x-ray capabilities, a closely supervised hospitalization area, and indoor boarding kennels with outdoor walking areas. At North Orange Veterinary Clinic we strive to offer not only sound advice, but also optimal veterinary care, thus allowing you the enjoyment of your companion for a maximum number of years. Our job is not only to treat your pet when he or she isn't feeling well, but also to help you learn how to keep your best friend happy and healthy.",
+  "services": [
+    {
+      "name": "General Exams (dog or cat)",
+      "description": "While it is critical that you have your dog or cat examined when they seem like they're ill or injured, it's also important to have them go through a periodic checkup to make sure their nutritional health is consistently sound."
+    },
+    {
+      "name": "Vaccinations",
+      "description": "There are many serious conditions and diseases that are avoidable with simple vaccinations. The process is quick and easy, and usually takes just minutes. Contact us today to make sure that your pet is up-to-date on all of their shots."
+    },
+    {
+      "name": "Spay and Neuter",
+      "description": "Considering spaying or neutering your pet is the responsibility of every pet owner to help control the unchecked population boom of dogs and cats. In addition, spaying or neutering your pet avoids certain health and grooming complications."
+    },
+    {
+      "name": "Anesthetic Dental",
+      "description": "Dental care can not only make your pet's breath more pleasant but can also prevent serious problems in the future by catching and treating them now. Sometimes, dental care requires a little more finesse, especially when the required treatment involves tooth repair or extraction. We can safely administer anesthesia to ensure that the pet stays still and calm while we address the issue they're going through."
+    },
+    {
+      "name": "Comprehensive Laboratory Testing",
+      "description": "Comprehensive laboratory testing for accurate diagnosis."
+    },
+    {
+      "name": "Digital X-Rays",
+      "description": "In-house x-ray capabilities for fast, accurate diagnostics."
+    },
+    {
+      "name": "Parasite Control",
+      "description": "Parasite (intestinal worms, flea/tick and heartworm) control."
+    },
+    {
+      "name": "Prescription Diets",
+      "description": "Prescription diets for a variety of medical conditions."
+    },
+    {
+      "name": "Acupuncture",
+      "description": "Traditional Chinese Veterinary Medicine including acupuncture."
+    },
+    {
+      "name": "Herbal Therapies",
+      "description": "Holistic, Eastern and alternative medicine including herbal therapies."
+    }
+  ],
+  "veterinarians": [
+    {
+      "name": "Dr. Dawn Love",
+      "title": "Doctor of Veterinary Medicine",
+      "photo": "assets/images/dr-love.jpg",
+      "bio": "Dr. Dawn Love has served in the Marine Corps and Marine Corps Reserve for the past 29 years and has traveled extensively doing logistics and civil affairs support. She attended Virginia Tech for her undergraduate studies and was a member of the Corps of Cadets. In 2009 she earned her Doctorate of Veterinary Medicine from Western University College of Veterinary Medicine and started as an Equine and large animal practitioner in Southern California. She has additional advanced degrees from Boston University and the University of Minnesota. After a few years as an ambulatory veterinarian, Dr. Love made a natural switch to companion animal medicine as a dedicated advocate for preventative care and wellness. She believes deeply in protecting the human-animal bond and that every animal should have a chance to spend their last days in comfort and surrounded by their human and animal family."
+    },
+    {
+      "name": "Dr. Daniel Lane",
+      "title": "Doctor of Veterinary Medicine",
+      "photo": "assets/images/dr-lane.jpg",
+      "bio": "Dr. Lane graduated from UC Davis in 1970 with a degree in Veterinary Medicine. Dr. Lane has owned three different practices in San Diego County and has managed up to four practices until being sold. He enjoys being a small animal practitioner at North Orange Veterinary Clinic."
+    },
+    {
+      "name": "Dr. Kaitlin Leshaw",
+      "title": "Doctor of Veterinary Medicine",
+      "photo": "assets/images/dr-leshaw.jpg",
+      "bio": "Dr. Leshaw enjoys all aspects of veterinary medicine and has been practicing small animal medicine in Southern California for 5 years. Her current interests include small animal internal medicine, preventative care, and fostering relationships with patients and their families."
+    }
+  ],
+  "staff": [
+    {
+      "name": "Erin McGhee",
+      "title": "Hospital Administrator"
+    },
+    {
+      "name": "Jonathan",
+      "title": "Veterinary Staff",
+      "bio": "Jonathan is the oldest son of the Smith family who started North Orange Veterinary Clinic. He has been helping his dad with Veterinary Medicine for over 10 years."
+    },
+    {
+      "name": "Heather",
+      "title": "Client Service Coordinator",
+      "bio": "Heather has been a customer service representative in the veterinary field since 2018. She is a Fallbrook native and has owned a variety of small pets all her life. She currently owns 3 dogs that her family has rescued."
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Dr. Love and her staff are the perfect balance between professional and welcoming. I'm so happy to have found North Orange Veterinary!"
+    },
+    {
+      "text": "Whoa, what an extraordinary vet clinic! We drive from Oceanside to come here. Everyone takes great care of my two fur babies. They get excited when they come in and treat them like one of their own."
+    },
+    {
+      "text": "The staff, the doctor, the facility was top notch. I will be taking all of my animals there from now on. The best Vet we have used."
+    },
+    {
+      "text": "Everyone here was amazing. Incredibly caring and attentive. They managed to squeeze us into the schedule and get us an emergency appointment for my kitty. They somehow managed to make an incredibly stressful situation so much better."
+    },
+    {
+      "text": "Modern facility, friendly staff, sharp doctors. We took our 14 year old dogs here for cancer screening tests (both) and allergy treatment (one.) Pricing is more than fair and on both visits we were given options with guidance — but zero pressure."
+    }
+  ],
+  "emergency_contacts": [
+    {
+      "name": "Veterinary Specialty Group",
+      "phone": "(760) 466-0600",
+      "address": "2055 Montiel Rd, Ste #104, San Marcos, CA 92069"
+    },
+    {
+      "name": "California Veterinary Specialists (Carlsbad)",
+      "phone": "(760) 973-4722",
+      "address": "2310 Faraday Avenue, Carlsbad, CA 92008"
+    }
+  ],
+  "brand_colors": {
+    "primary": "#2e6da4",
+    "secondary": "#4caf8e",
+    "accent": "#f5a623"
+  },
+  "images_downloaded": [
+    "assets/images/logo.png",
+    "assets/images/doctor-at-work.jpg",
+    "assets/images/front-room.jpg",
+    "assets/images/reception.jpg",
+    "assets/images/dr-love.jpg",
+    "assets/images/dr-lane.jpg",
+    "assets/images/dr-leshaw.jpg"
+  ],
+  "scraping_notes": "Site uses Avada WordPress theme with heavy JavaScript rendering. Most content extracted via raw HTML parsing. Phone, email, address, services, veterinarian bios, staff info, and testimonials all extracted from real site pages. Brand colors estimated from site aesthetic (blue primary palette typical for veterinary clinics)."
+}
